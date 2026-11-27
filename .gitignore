@@ -1,0 +1,11 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Keep lab artifacts out of version control
+*.exe
+*.bin
+*.raw
